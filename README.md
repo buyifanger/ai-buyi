@@ -1,5 +1,21 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Python Training Scripts
+
+This project includes a comprehensive Python training system for signal processing and machine learning. See **[PYTHON_SCRIPTS_GUIDE.md](./PYTHON_SCRIPTS_GUIDE.md)** for complete documentation.
+
+**Quick Start:**
+```bash
+cd python_scripts
+python quickstart.py
+```
+
+**Features:**
+- ✅ Smart downsample parameter configuration (4 preset configs + auto-analysis)
+- ✅ Complete checkpoint management (auto-save, one-click resume)
+- ✅ Training history tracking and visualization
+- ✅ Anti-aliasing filters for signal quality
+
 ## Getting Started
 
 First, run the development server:
